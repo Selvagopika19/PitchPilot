@@ -1,0 +1,18 @@
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+.env
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Logs
+*.log
+
+# System
+.vscode/
+.DS_Store
